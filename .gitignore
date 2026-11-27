@@ -1,5 +1,11 @@
-node_modules/
-.DS_Store
 *.log
-coverage/
+*.pyc
+.DS_Store
+.env
+.env.*
 .preview/
+.venv/
+__pycache__/
+coverage/
+dist/*.tmp
+node_modules/
