@@ -1,0 +1,17 @@
+{
+  "name": "free-music-practice-printables-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Free, print-ready practice logs, scale and chord trackers, sight-reading drills, metronome routines, and recital checklists for beginner musicians.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

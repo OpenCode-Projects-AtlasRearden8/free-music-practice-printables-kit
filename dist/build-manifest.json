@@ -1,0 +1,87 @@
+{
+  "printables": [
+    {
+      "slug": "practice-log",
+      "title": "Daily Practice Log",
+      "words": 283,
+      "file": "printables/practice-log.html"
+    },
+    {
+      "slug": "weekly-practice-planner",
+      "title": "Weekly Practice Planner",
+      "words": 276,
+      "file": "printables/weekly-practice-planner.html"
+    },
+    {
+      "slug": "scale-tracker",
+      "title": "Scale Tracker",
+      "words": 367,
+      "file": "printables/scale-tracker.html"
+    },
+    {
+      "slug": "chord-tracker",
+      "title": "Chord Tracker",
+      "words": 437,
+      "file": "printables/chord-tracker.html"
+    },
+    {
+      "slug": "sight-reading-drills",
+      "title": "Sight-Reading Drills",
+      "words": 659,
+      "file": "printables/sight-reading-drills.html"
+    },
+    {
+      "slug": "metronome-routines",
+      "title": "Metronome Routines",
+      "words": 494,
+      "file": "printables/metronome-routines.html"
+    },
+    {
+      "slug": "recital-checklist",
+      "title": "Recital Checklist",
+      "words": 611,
+      "file": "printables/recital-checklist.html"
+    },
+    {
+      "slug": "technique-warm-up-log",
+      "title": "Technique Warm-Up Log",
+      "words": 479,
+      "file": "printables/technique-warm-up-log.html"
+    }
+  ],
+  "guides": [
+    {
+      "slug": "beginner-practice-guide",
+      "title": "A Beginner's Guide to Calm, Useful Piano Practice",
+      "words": 3425,
+      "file": "guides/beginner-practice-guide.html"
+    },
+    {
+      "slug": "home-printing-guide",
+      "title": "The Home Printing Guide for Practice Printables",
+      "words": 3386,
+      "file": "guides/home-printing-guide.html"
+    },
+    {
+      "slug": "sight-reading-metronome-guide",
+      "title": "Sight-Reading and Metronome Guide for Beginners",
+      "words": 3271,
+      "file": "guides/sight-reading-metronome-guide.html"
+    }
+  ],
+  "guideWordTotal": 10082,
+  "generated": [
+    "printables/practice-log.html",
+    "printables/weekly-practice-planner.html",
+    "printables/scale-tracker.html",
+    "printables/chord-tracker.html",
+    "printables/sight-reading-drills.html",
+    "printables/metronome-routines.html",
+    "printables/recital-checklist.html",
+    "printables/technique-warm-up-log.html",
+    "guides/beginner-practice-guide.html",
+    "guides/home-printing-guide.html",
+    "guides/sight-reading-metronome-guide.html",
+    "index.html"
+  ]
+}
